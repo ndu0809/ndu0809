@@ -32,6 +32,8 @@ I'm passionate about web development and exploring technologies to create modern
   </a>
 </p>
 
+---
+
 ### Tech Stack & Tools
 
 <p align="left">
@@ -49,21 +51,20 @@ I'm passionate about web development and exploring technologies to create modern
 ### GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ndu0809&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ndu0809&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ndu0809&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/ndu0809/ndu0809/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-  />
 </p>
 
 <p align="center">
   <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ndu0809&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ndu0809/ndu0809/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 </p>
 
 ---
