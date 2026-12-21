@@ -64,7 +64,10 @@ I'm passionate about web development and exploring technologies to create modern
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ndu0809/ndu0809/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img
+    src="https://raw.githubusercontent.com/ndu0809/ndu0809/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
