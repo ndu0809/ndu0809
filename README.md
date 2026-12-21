@@ -16,12 +16,15 @@ Here are some ideas to get you started:
 -->
 
 ### <summary><strong>Let's connect!</strong></summary>
-<a href="https://www.instagram.com/rinrin_675?evlk=MWJidWE1NnZsdWlibA==">
-  <img align="left" alt="Goo's Instagram" width="20px" src="https://simpleicons.now.sh/instagram/495f7e" />
-</a>
-<a href="https://www.instagram.com/rinanaartz/">
-  <img align="left" alt="Goo's Instagram" width="20px" src="https://simpleicons.now.sh/instagram/495f7e" />
-</a>
+
+<p align="left">
+  <a href="https://www.instagram.com/rinrin_675/" target="_blank">
+    <img align="center" src="https://img.shields.io/badge/@rinrin__675-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram rinrin_675" />
+  </a>
+  <a href="https://www.instagram.com/rinanaartz/" target="_blank">
+    <img align="center" src="https://img.shields.io/badge/@rinanaartz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram rinanaartz" />
+  </a>
+</p>
 
 ### 💻 Tech Stack
 
