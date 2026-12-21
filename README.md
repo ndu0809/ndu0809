@@ -1,4 +1,4 @@
-# Hi there, I'm Ndu! 👋
+# Heyyo there, Ndu is here! 👋
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&width=435&lines=Welcome+to+my+GitHub!;Web+Development+Enthusiast;Always+Learning+%26+Building." alt="Typing SVG" />
