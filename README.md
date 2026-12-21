@@ -10,14 +10,13 @@ I'm passionate about web development and exploring technologies to create modern
 
 ### About Me
 
-- 🔭 I'm currently working on web development projects.
-- 🌱 I'm currently learning and exploring new technologies.
-- 👯 I'm looking to collaborate on creative web development projects.
-- 🤔 I'm always open to learning new things and sharing ideas.
-- 💬 Ask me about HTML, CSS, PHP, JavaScript, Vue, React, and Tailwind CSS.
-- 📫 How to reach me: Be kind, say hi on Instagram!
-- 😄 Pronouns: She/Her
-- ⚡ Fun fact: I have a soft spot for art, creativity, and all the little things that make life more colorful!
+- I'm currently working on web development projects.
+- I'm currently learning and exploring new technologies.
+- I'm looking to collaborate on creative web development projects.
+- I'm always open to learning new things and sharing ideas.
+- How to reach me: Be kind, say hi on Instagram!
+- Pronouns: She/Her
+- Fun fact: I have a soft spot for art, creativity, and all the little things that make life more colorful!
 
 ---
 
